@@ -1,0 +1,8 @@
+# build artefacts
+*.o
+*.a
+*.out
+
+# editor / OS
+.vscode/
+.DS_Store
